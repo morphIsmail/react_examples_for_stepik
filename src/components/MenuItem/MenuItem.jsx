@@ -1,7 +1,7 @@
 import './MenuItem.css'
 
-export default function MenuItem({title}) {
+export default function MenuItem({children, onClick}) {
   return(
-    <li className='button'>{title}</li>
+    <li className='button' onClick={onClick}>{children}</li>
   )
 }

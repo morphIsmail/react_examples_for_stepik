@@ -3,6 +3,10 @@ import MenuItem from './MenuItem/MenuItem.jsx'
 const data = ['Home', 'About us', 'Services', 'Contacts']
 
 export default function Header() {
+
+  function handleClick(type) {
+    console.log('Click', type)
+  }
   const altText = 'Text'
 
   return (
@@ -13,10 +17,10 @@ export default function Header() {
       <button>Перейти</button>
 
       <ul>
-        <MenuItem title={data[0]} />
-        <MenuItem title={data[1]} />
-        <MenuItem title={data[2]} />
-        <MenuItem title={data[3]} />
+        <MenuItem onClick={()=>handleClick('bnt1')}>{data[0]}</MenuItem>
+        <MenuItem onClick={()=>handleClick('bnt2')}>{data[1]}</MenuItem>
+        <MenuItem onClick={()=>handleClick('bnt3')}>{data[2]}</MenuItem>
+        <MenuItem onClick={()=>handleClick('bnt4')}>{data[3]}</MenuItem>
       </ul>
     </header>
   )
