@@ -1,7 +1,7 @@
 import './MenuItem.css'
 
-export default function MenuItem({children, onClick}) {
+export default function MenuItem({children, onClick, isActive}) {
   return(
-    <li className='button' onClick={onClick}>{children}</li>
+    <li className={isActive ? 'button active' : 'button'} onClick={onClick}>{children}</li>
   )
 }
