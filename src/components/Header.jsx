@@ -21,20 +21,20 @@ export default function Header() {
       <ul>
         <MenuItem 
           isActive={contentType==='btn1'} 
-          onClick={()=>handleClick('btn1')}>{data[0]}
-        </MenuItem>
+          onClick={()=>handleClick('btn1')}
+        >{data[0]}</MenuItem>
         <MenuItem 
           isActive={contentType==='btn2'} 
-          onClick={()=>handleClick('btn2')}>{data[1]}
-        </MenuItem>
+          onClick={()=>handleClick('btn2')}
+        >{data[1]}</MenuItem>
         <MenuItem 
           isActive={contentType==='btn3'} 
-          onClick={()=>handleClick('btn3')}>{data[2]}
-        </MenuItem>
+          onClick={()=>handleClick('btn3')}
+        >{data[2]}</MenuItem>
         <MenuItem 
           isActive={contentType==='btn4'} 
-          onClick={()=>handleClick('btn4')}>{data[3]}
-        </MenuItem>
+          onClick={()=>handleClick('btn4')}
+        >{data[3]}</MenuItem>
       </ul>
 
       {contentType && <p>{textOnPage[contentType]}</p>}
