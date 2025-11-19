@@ -3,3 +3,18 @@
   max-width: 500px;
   width: 100%;
 }
+.controlInput, .controlSelect {
+  padding: 20px 10px;
+  border-radius: 10px;
+  width: 300px;
+  border: none;
+  display: block;
+  margin: 0 auto 10px;
+}
+.controlLabel {
+  display: block;
+  margin-bottom: 10px;
+}
+.controlButton {
+  padding: 10px;
+}
